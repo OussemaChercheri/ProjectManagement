@@ -1,0 +1,84 @@
+# depslib dependency file v1.0
+1755026641 source:c:\users\asus\documents\projectmanagement\authmanager.cpp
+	"AuthManager.h"
+	"FileManager.h"
+	<algorithm>
+	<iostream>
+
+1755026601 c:\users\asus\documents\projectmanagement\authmanager.h
+	<vector>
+	<string>
+	"User.h"
+
+1755026294 c:\users\asus\documents\projectmanagement\user.h
+	<string>
+	<vector>
+
+1755026536 c:\users\asus\documents\projectmanagement\filemanager.h
+	<vector>
+	<string>
+	"User.h"
+	"Project.h"
+	"Task.h"
+	"Subtask.h"
+
+1755026491 c:\users\asus\documents\projectmanagement\project.h
+	<string>
+	<vector>
+	"Task.h"
+
+1755026442 c:\users\asus\documents\projectmanagement\task.h
+	<string>
+	<vector>
+	"Subtask.h"
+
+1755026365 c:\users\asus\documents\projectmanagement\subtask.h
+	<string>
+
+1755026711 source:c:\users\asus\documents\projectmanagement\main.cpp
+	<iostream>
+	<string>
+	<limits>
+	"AuthManager.h"
+	"ProjectManager.h"
+	"User.h"
+	"Project.h"
+	"Task.h"
+	"Subtask.h"
+
+1755027082 c:\users\asus\documents\projectmanagement\projectmanager.h
+	<vector>
+	"Project.h"
+	"Task.h"
+	"Subtask.h"
+	"AuthManager.h"
+
+1755026511 source:c:\users\asus\documents\projectmanagement\project.cpp
+	"Project.h"
+	<sstream>
+	<algorithm>
+
+1755026858 source:c:\users\asus\documents\projectmanagement\filemanager.cpp
+	<string>
+	<vector>
+
+1755026406 source:c:\users\asus\documents\projectmanagement\subtask.cpp
+	"Subtask.h"
+	<sstream>
+
+1755026469 source:c:\users\asus\documents\projectmanagement\task.cpp
+	"Task.h"
+	<sstream>
+	<algorithm>
+
+1755026334 source:c:\users\asus\documents\projectmanagement\user.cpp
+	"User.h"
+	<sstream>
+	<algorithm>
+
+1755027096 source:c:\users\asus\documents\projectmanagement\projectmanager.cpp
+	"ProjectManager.h"
+	"FileManager.h"
+	<iostream>
+	<algorithm>
+

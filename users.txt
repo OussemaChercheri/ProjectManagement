@@ -1,0 +1,2 @@
+admin|admin123|admin
+Ali|123456|employee|Ali ben Ali|Tunis|Ariana|1
